@@ -1,0 +1,6 @@
+{
+  "name": "Donghua Hindi",
+  "description": "Donghua Hindi video membership streaming with tiered plans, Media3 playback, local Room storage, and AI curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
